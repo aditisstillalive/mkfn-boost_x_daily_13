@@ -28,6 +28,19 @@ AI" story posts, which draw more reposts, quotes and likes than the short thread
 an earlier entry quoted; they refuse only repeated words, so every draft is in new words, checked by
 `node tools/drafts.mjs` (under 25% shared words against every post of _08 to _12 and against each other).
 
+## Posted
+
+All 4 drafts were posted by @postduluaja on 2026-12-15 between 22:06:48 and 22:07:37 UTC, inside the window, with
+the D2 and D3 wording fixes from review 9af31eda. Read back through api.fxtwitter.com, each quotes its planned make.fun
+post and carries its own play code; the entrant liked each quoted make.fun post. POSTS.json lists them in this order:
+
+| draft | our post | quotes |
+| --- | --- | --- |
+| D1 | [2132960594156474826](https://x.com/postduluaja/status/2132960594156474826) | [2132629919830274265](https://x.com/makefunai/status/2132629919830274265) |
+| D2 | [2132960679154041069](https://x.com/postduluaja/status/2132960679154041069) | [2130763312912814529](https://x.com/makefunai/status/2130763312912814529) |
+| D3 | [2132960744849498308](https://x.com/postduluaja/status/2132960744849498308) | [2131489503575740727](https://x.com/makefunai/status/2131489503575740727) |
+| D4 | [2132960798016467363](https://x.com/postduluaja/status/2132960798016467363) | [2131609664681083027](https://x.com/makefunai/status/2131609664681083027) |
+
 ## Posting steps (for @postduluaja)
 
 1. Open each draft's "Quote it" link while signed in as @postduluaja: it opens X's composer with the text and the
