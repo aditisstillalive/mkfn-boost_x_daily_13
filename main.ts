@@ -26,7 +26,12 @@ function fail(msg: string): never {
   process.exit(1);
 }
 
-const raw = readFileSync(join(BOT_DIR, 'POSTS.json'), 'utf8');
+let raw = '';
+try {
+  raw = readFileSync(join(BOT_DIR, 'POSTS.json'), 'utf8');
+} catch (err) {
+  fail(`could not be read from ${BOT_DIR} (${(err as Error).message})`);
+}
 let parsed: unknown;
 try {
   parsed = JSON.parse(raw);
@@ -38,12 +43,18 @@ if (!Array.isArray(posts)) fail('needs the list form {"posts": [...]}');
 if (posts.length < 1 || posts.length > 4) fail(`names ${posts.length} posts; 1 to 4 are allowed`);
 
 const ids = new Set<string>();
+let account: string | undefined; // the gate refuses a post not by the same X account as the first one
 for (const [i, url] of posts.entries()) {
   if (typeof url !== 'string') fail(`item ${i + 1} is not a string`);
-  const m = STATUS_URL.exec(url);
+  if (url.includes('<')) fail(`item ${i + 1} is still the starter's placeholder: put a real post address in`);
+  const m = STATUS_URL.exec(url.trim());
   if (!m) fail(`item ${i + 1} is not an X status address: ${url}`);
   const [, handle, id] = m;
   if (handle?.toLowerCase() === 'makefunai') fail(`item ${i + 1} is make.fun's own post`);
+  if (handle) {
+    account ??= handle.toLowerCase();
+    if (handle.toLowerCase() !== account) fail(`item ${i + 1} is by @${handle}, not @${account} like the posts before it`);
+  }
   if (ids.has(id)) fail(`item ${i + 1} repeats post ${id}`);
   ids.add(id);
   const ms = Number((BigInt(id) >> 22n) + TWITTER_EPOCH);
