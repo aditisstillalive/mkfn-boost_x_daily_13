@@ -52,20 +52,20 @@ code `makefun-fishbowl-orange-paper`
 **D2.** Quotes Shelf-Made Tycoon [2130763312912814529](https://x.com/makefunai/status/2130763312912814529), code
 `makefun-badger-pitcher-ladder`
 
-> gw kira game ngatur logistik itu niche. ternyata $49,523 gross di dua pekan perdana, ngaku developernya.
+> gw kira game ngatur logistik itu niche. ternyata $49,523 gross di dua pekan perdana, kata developernya.
 > @makefunai makefun-badger-pitcher-ladder
 > lo betah main yg adem, atau yg deg-degan?
 
-[Quote it](https://x.com/intent/post?text=gw%20kira%20game%20ngatur%20logistik%20itu%20niche.%20ternyata%20%2449%2C523%20gross%20di%20dua%20pekan%20perdana%2C%20ngaku%20developernya.%0A%40makefunai%20makefun-badger-pitcher-ladder%0Alo%20betah%20main%20yg%20adem%2C%20atau%20yg%20deg-degan%3F&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2130763312912814529)
+[Quote it](https://x.com/intent/post?text=gw%20kira%20game%20ngatur%20logistik%20itu%20niche.%20ternyata%20%2449%2C523%20gross%20di%20dua%20pekan%20perdana%2C%20kata%20developernya.%0A%40makefunai%20makefun-badger-pitcher-ladder%0Alo%20betah%20main%20yg%20adem%2C%20atau%20yg%20deg-degan%3F&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2130763312912814529)
 
 **D3.** Quotes WalletFeed [2131489503575740727](https://x.com/makefunai/status/2131489503575740727), code
 `makefun-pinwheel-cougar-bucket`
 
-> gak perlu ide raksasa. app perdana vibe coding ini cuma mindahin data apple card, dia klaim $500 MRR.
+> gak perlu ide raksasa. app vibe coding perdananya cuma mindahin data apple card, dia klaim $500 MRR.
 > @makefunai makefun-pinwheel-cougar-bucket
 > lo mulai dari masalah kecil, atau ngejar tren?
 
-[Quote it](https://x.com/intent/post?text=gak%20perlu%20ide%20raksasa.%20app%20perdana%20vibe%20coding%20ini%20cuma%20mindahin%20data%20apple%20card%2C%20dia%20klaim%20%24500%20MRR.%0A%40makefunai%20makefun-pinwheel-cougar-bucket%0Alo%20mulai%20dari%20masalah%20kecil%2C%20atau%20ngejar%20tren%3F&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2131489503575740727)
+[Quote it](https://x.com/intent/post?text=gak%20perlu%20ide%20raksasa.%20app%20vibe%20coding%20perdananya%20cuma%20mindahin%20data%20apple%20card%2C%20dia%20klaim%20%24500%20MRR.%0A%40makefunai%20makefun-pinwheel-cougar-bucket%0Alo%20mulai%20dari%20masalah%20kecil%2C%20atau%20ngejar%20tren%3F&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2131489503575740727)
 
 **D4.** Quotes Swipefast [2131609664681083027](https://x.com/makefunai/status/2131609664681083027), code
 `makefun-signpost-sundial-gazebo`
